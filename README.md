@@ -31,25 +31,6 @@ Au-delà de l'intuition des studios, les données historiques permettent-elles d
 - **Machine Learning :** Scikit-learn
 - **Environnement :** Google Colab / Jupyter Notebook
 
----
-
-
-## 🎯 Problématique
-
-Au-delà de l'intuition des studios, les données historiques permettent-elles d'anticiper le succès d'une œuvre ? Nous répondons à deux questions :
-1. **Succès commercial :** Peut-on estimer la rentabilité nette (`revenue - budget`) d'un film ?
-2. **Succès critique :** Est-il possible de prévoir la note moyenne du public (`vote_average`) sur la base de critères techniques ?
-
----
-
-## 📊 Données & Prétraitement
-
-- **Source :** [The Movie Database (TMDB) Comprehensive Dataset](https://www.kaggle.com/datasets/rishabhkumar2003/the-movie-database-tmdb-comprehensive-dataset) (Kaggle).
-- **Volume :** 9 771 films bruts → **3 429 films exploitables** après nettoyage (fusion des tables `movies`, `crew` et `cast`, suppression des valeurs manquantes et filtrage des budgets/revenus nuls).
-- **Feature engineering :**
-  - Extraction du réalisateur (`director`), de l'acteur principal (`main_actor`), de l'année et du mois de sortie.
-  - Encodage binaire (*one-hot*) des genres multiples via `get_dummies`.
-  - **Ajustement à l'inflation (base dollars 2026)** des budgets et revenus pour comparer équitablement les films des années 1920 à 2026.
 
 ---
 
@@ -79,4 +60,3 @@ L'ajout de fonctionnalités de **NLP** (analyse du synopsis `overview` et des cr
 
 
 
-Si tu as déjà généré les résultats de tes 3 modèles, envoie-moi les métriques et je les intègre dans le tableau.
