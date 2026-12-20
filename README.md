@@ -18,7 +18,7 @@ Au-delà de l'intuition des studios, les données historiques permettent-elles d
 
 ## 💼 Compétences & Méthodologie
 
-![Compétences et méthodologie du projet TMDB](compétences%20Data%20Science.jpeg)
+![Compétences et méthodologie du projet TMDB](/competences_Data_Science.png)
 
 
 ---
