@@ -16,14 +16,9 @@ Au-delà de l'intuition des studios, les données historiques permettent-elles d
 
 ---
 
-## 💼 Compétences démontrées
+## 💼 Compétences & Méthodologie
 
-- **Data Wrangling & Cleaning (Pandas / NumPy) :** fusion de tables relationnelles hétérogènes (`merge`), gestion des types et des valeurs aberrantes/manquantes (`dropna`, `to_numeric`), filtrage métier rigoureux.
-- **Feature Engineering :** extraction de variables temporelles et catégorielles, encodage *one-hot* de variables multi-labels (`get_dummies`), et normalisation financière (ajustement des budgets/revenus à l'inflation).
-- **Analyse Exploratoire (EDA) & DataViz :** calcul de matrices de corrélation, création de graphiques comparatifs lisibles avec Matplotlib et Seaborn, interprétation statistique et identification de biais (valeurs nulles, données manquantes).
-- **Démarche Scientifique & Esprit Critique :** formulation d'hypothèses mesurables, remise en question des résultats (limites des données tabulaires face aux facteurs marketing/externes) et proposition de pistes d'amélioration (NLP, historiques de box-office).
-- **Travail collaboratif & Documentation :** conduite de projet en binôme et rédaction d'un notebook reproductible et structuré (Jupyter / Google Colab).
-
+![Compétences et méthodologie du projet TMDB](compétences%20Data%20Science.jpeg)
 
 
 ---
